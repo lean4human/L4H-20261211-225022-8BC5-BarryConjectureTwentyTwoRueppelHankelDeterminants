@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-225022-8BC5-BarryConjectureTwentyTwoRueppelHankelDeterminants",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $H_n=D_n(c)$ be the Hankel determinant of the complement and let $h_n=D_n(d)$ be the Hankel determinant of the first differences. Barry conjectured that for every $n\\ge 0$,\n$$\n|h_n|=\\sqrt{|H_{n+1}|-|H_n|}.\n$$\nThe square root is the nonnegative real square root, so the claim includes nonnegativity of the radicand at every index.\n\nThe printed claim has a counterexample at $n=2$. Direct calculation gives $h_2=1$, $H_2=-1$, and $H_3=0$, so the radicand is $-1$.",
+          "title": "Barry’s Conjecture Twenty-Two on Rueppel Hankel Determinants",
+          "value": "The conjecture links Hankel determinant magnitudes for the first differences of the Rueppel sequence to consecutive Hankel determinant magnitudes for its complement. The printed identity fails at index two."
+        },
+        "zh": {
+          "statement": "记补数列的汉克尔行列式为 $H_n=D_n(c)$，一阶差分数列的汉克尔行列式为 $h_n=D_n(d)$。巴里猜想对每个 $n\\ge 0$ 都有\n$$\n|h_n|=\\sqrt{|H_{n+1}|-|H_n|}.\n$$\n这里取非负实平方根，因此原命题也断言每个下标处的被开方数均非负。\n\n原文命题在 $n=2$ 处有反例。直接计算得 $h_2=1$、$H_2=-1$、$H_3=0$，故被开方数为 $-1$。",
+          "title": "巴里关于吕佩尔数列汉克尔行列式的第二十二猜想",
+          "value": "该猜想把吕佩尔数列一阶差分的汉克尔行列式绝对值，与其补数列相邻两项汉克尔行列式的绝对值联系起来。原文等式在下标二处失效。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Paul Barry"
+        ],
+        "locator": "Section Five, Conjecture Twenty-Two, page fourteen. The complement is introduced on page thirteen.",
+        "path": "README.md",
+        "prior_credit": "Paul Barry proposed this identity in Conjecture Twenty-Two in his 2021 paper on generalized Rueppel sequences.",
+        "revision": "255d635cb6110907319365566a4bbcab221a3458",
+        "sha256": "52eb43b9115eb4e084ff76e7e016ff775336259f79e2b6b6ce3422b73228f195"
+      },
+      "state": "preparing",
+      "target_digest": "eee82eee094154a8203e57d762622a39fe5ad4b0daed4f17c48c5b73178f2c20"
+    }
+  }
 }
