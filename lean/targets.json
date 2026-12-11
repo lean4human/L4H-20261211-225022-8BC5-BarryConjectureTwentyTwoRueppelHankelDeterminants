@@ -24,6 +24,30 @@
           "value": "该猜想把吕佩尔数列一阶差分的汉克尔行列式绝对值，与其补数列相邻两项汉克尔行列式的绝对值联系起来。原文等式在下标二处失效。"
         }
       },
+      "review": {
+        "boundary_cases": "Index zero is included and uses a one-by-one determinant. Zero is allowed under the square root. Index two is the documented counterexample.",
+        "correspondence": {
+          "conclusion": "The absolute first-difference determinant equals the nonnegative real square root of the next absolute complement determinant minus the current absolute complement determinant.",
+          "correspondence": "The finite support test is equivalent to the paper’s generating series because every exponent is smaller than its power of two. The matrix entries, signs, and radical agree with the source.",
+          "definitions": "Section One gives the Rueppel generating series and Hankel indexing. Section Five supplies the complement and first differences, which are the inputs to the two integer determinants.",
+          "hypotheses": "The inputs are fixed and the assertion ranges over all natural indices. The source’s real square root requires a nonnegative radicand as part of the claimed relation.",
+          "reviewer": "site-review-29lXEJYrrUTeKbRiiM9ZXC4OfWaD3jC2fwgcjb6IyrY",
+          "scope": "This target registers the complete conjecture independently proposed in Section Five. The shifted-sequence product in Section Six and the reciprocal series in Section Three have their own statements.",
+          "source_statement": "Paul Barry’s Conjecture Twenty-Two in Section Five on page fourteen of the second arXiv version asks for the stated real square-root identity between Hankel transforms."
+        },
+        "dependencies": "The target imports Mathlib for finite integer matrices, determinants, natural powers, absolute values, real coercions and the real square root.",
+        "domains": "Sequence and Hankel indices are natural numbers. Matrix entries and determinants are integers. The equality involving the square root is in the real numbers.",
+        "evidence": {
+          "audit_sha256": "61f36c930faa2afa4f0dbd619f2b36ee9b5614f9a90b6742bdaceb3cf6b89528",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0c7472ba4144eda1d2c3c0c6a0a85628d562d34ca34abb79b3ab227328932b84"
+        },
+        "nonvacuity": "There are no external parameters or hypotheses. In particular the target covers index two, where the next complement determinant has magnitude zero and the current one has magnitude one.",
+        "preparer": "site-publication-255d635cb6110907319365566a4bbcab221a3458",
+        "reviewer": "site-review-29lXEJYrrUTeKbRiiM9ZXC4OfWaD3jC2fwgcjb6IyrY",
+        "source_sha256": "52eb43b9115eb4e084ff76e7e016ff775336259f79e2b6b6ce3422b73228f195",
+        "target_digest": "eee82eee094154a8203e57d762622a39fe5ad4b0daed4f17c48c5b73178f2c20"
+      },
       "source": {
         "authors": [
           "Paul Barry"
@@ -34,7 +58,7 @@
         "revision": "255d635cb6110907319365566a4bbcab221a3458",
         "sha256": "52eb43b9115eb4e084ff76e7e016ff775336259f79e2b6b6ce3422b73228f195"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "eee82eee094154a8203e57d762622a39fe5ad4b0daed4f17c48c5b73178f2c20"
     }
   }
