@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The index zero has the exponent zero as a witness, so the first Rueppel coefficient is one.",
+      "clause": "rueppel-support",
+      "conclusion": "A successful finite witness test produces one. All remaining indices have coefficient zero, as the paper’s series requires.",
+      "definitions": "The generating series on page two has one monomial at each power of two minus one, in agreement with the coefficient rule.",
+      "dependencies": "The definition uses natural-number powers and a finite witness test, with an integer result for the determinant inputs.",
+      "hypotheses": "If an exponent gives the required power of two, that exponent is strictly smaller than the power and hence smaller than the index plus one.",
+      "nonvacuity": "At index two the required power would be three, giving a zero coefficient and exercising the other branch of the definition.",
+      "quantifiers": "Each natural-number index has an integer coefficient. The existential witness is a nonnegative power exponent.",
+      "scope_and_credit": "Paul Barry states the fixed Rueppel sequence in Section One as the background for his Conjecture Twenty-Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero, the finite index type has one element and the determinant is the input sequence’s zeroth coefficient.",
+      "clause": "hankel-determinant",
+      "conclusion": "The integer determinant gives a signed output. The absolute values in the conjecture are applied to these signed outputs afterward.",
+      "definitions": "Each matrix entry is the input sequence at the sum of the row and column indices, as in Section One on page two.",
+      "dependencies": "Mathlib supplies finite matrices over the integers and their determinant. The formula itself fixes the Hankel indexing.",
+      "hypotheses": "The definition accepts an integer sequence, and each matrix is square because both indices have the same finite type.",
+      "nonvacuity": "At index two the convention uses three rows and three columns, so its entries include sequence coefficients through index four.",
+      "quantifiers": "The determinant definition ranges over every natural index. Its two matrix indices range independently from zero through that index.",
+      "scope_and_credit": "Barry’s Section One gives the determinant indexing convention. It is reused for both inputs in his Conjecture Twenty-Two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At coefficient index zero the complement and difference are both zero because the first two Rueppel terms are one.",
+      "clause": "complement-and-differences",
+      "conclusion": "The two frozen definitions apply the same Hankel determinant to the respective sequences named in the opening sentence of the conjecture.",
+      "definitions": "The uppercase sequence takes the complement by subtracting the current term from one. The lowercase sequence uses the next term minus the current term.",
+      "dependencies": "Both transforms use the preceding Rueppel and integer determinant definitions and require no other sequence inputs.",
+      "hypotheses": "Both inputs are integer sequences, which retains negative entries in the first differences where a Rueppel term falls from one to zero.",
+      "nonvacuity": "At coefficient index one the first difference is negative one. This entry exercises signed arithmetic and checks the order of subtraction.",
+      "quantifiers": "Each input coefficient is defined for every natural sequence index, and each input determines a Hankel determinant at every natural matrix index.",
+      "scope_and_credit": "Page thirteen introduces the complement. On page fourteen Barry assigns it to uppercase H and the first differences to lowercase h.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The universal binder includes index zero and the expression uses the successor index for the first uppercase determinant on the right.",
+      "clause": "universal-index",
+      "conclusion": "The universal binder puts both parts of the real square-root claim inside the scope of every natural-number index.",
+      "definitions": "At each index the uppercase and lowercase symbols refer to the determinants of the fixed complement and first-difference sequences.",
+      "dependencies": "The universal comparison uses only the two fixed Hankel transforms and the real square-root expression in the following clause.",
+      "hypotheses": "The statement applies at every index without a parity restriction or an extra assumption on determinants.",
+      "nonvacuity": "Each index gives a concrete determinant comparison. The recorded counterexample at index two independently tests the universal claim.",
+      "quantifiers": "The paper asserts an identity of Hankel-transform sequences. Its zero-based convention expands this to every natural-number index.",
+      "scope_and_credit": "Barry’s numbered conjecture uses these two fixed transforms. His paper places the reciprocal-series conjecture in Section Three and a product conjecture in Section Six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero radicand is allowed and requires the absolute value on the left to be zero, consistent with the source’s square-root notation.",
+      "clause": "real-square-root",
+      "conclusion": "The absolute value of the signed first-difference determinant, coerced to the reals, equals the nonnegative real square root of the integer radicand coerced to the reals.",
+      "definitions": "The radicand subtracts the absolute value at the current index from the absolute value at the next index. The radical covers the entire difference.",
+      "dependencies": "Mathlib supplies integer absolute value, the coercions to the reals, and the real square root. The nonnegativity conjunct enforces the paper’s real domain explicitly.",
+      "hypotheses": "The ordinary real square root in the source requires a nonnegative radicand. The frozen target expresses that domain condition as part of the assertion.",
+      "nonvacuity": "At index two the complement determinant magnitudes are one then zero. Their difference is negative one and violates the required domain condition.",
+      "quantifiers": "For every natural-number index, the conclusion requires both nonnegativity of the radicand and the displayed equality.",
+      "scope_and_credit": "The displayed equality is Barry’s Conjecture Twenty-Two on page fourteen. The counterexample reports the status of that conjecture and is separate from its asserted equality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0c7472ba4144eda1d2c3c0c6a0a85628d562d34ca34abb79b3ab227328932b84",
+  "repository": "lean4human/L4H-20261211-225022-8BC5-BarryConjectureTwentyTwoRueppelHankelDeterminants",
+  "reviewer_operation": "site-review-29lXEJYrrUTeKbRiiM9ZXC4OfWaD3jC2fwgcjb6IyrY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second arXiv version gives the Rueppel coefficients and zero-based determinant convention on pages one and two, the complement on page thirteen, and both transform assignments and the full radical equality in Conjecture Twenty-Two on page fourteen. The frozen manuscript and Lean express each definition, the universal index, and the ordinary real square-root domain. The index-two computation is counterexample evidence appended to the presentation and the target retains the direction Barry asserted. Example Twenty-One concerns Josephus, and Conjectures Ten and Twenty-Three give separately stated claims with different inputs.",
+  "source_digest": "52eb43b9115eb4e084ff76e7e016ff775336259f79e2b6b6ce3422b73228f195",
+  "target_id": "proposition"
+}
